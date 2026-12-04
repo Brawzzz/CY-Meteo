@@ -1110,7 +1110,7 @@ int main(int argc, char *argv[]){
                             error = 4;
                             exit(error);
                         }
-                        // fill the is tab with alll the single id
+                        // fill the is tab with all the single id
                         id_file = fopen(id_filename , "r");
                         if (id_file == NULL){
                             error = 4;
@@ -1230,8 +1230,10 @@ int main(int argc, char *argv[]){
                                         if ( dataset != NULL) {
                                         
                                             int id_i = dataset -> id;
+
                                             char* d_i = dataset -> date;
                                             char* h_i = dataset -> hour; 
+                                            
                                             double data_i = dataset -> data;
                                             double min_i = dataset -> min;
                                             double max_i = dataset -> max;
@@ -1260,8 +1262,10 @@ int main(int argc, char *argv[]){
                                         if ( dataset != NULL) {
                                         
                                             int id_i = dataset -> id;
+
                                             char* d_i = dataset -> date;
                                             char* h_i = dataset -> hour; 
+
                                             double data_i = dataset -> data;
                                             double min_i = dataset -> min;
                                             double max_i = dataset -> max;

@@ -99,7 +99,7 @@ case $filter in
 		    set xtics offset 1,0.25 right  
 		    set xtics rotate by 45  
 		    unset key                                
-		    plot "$file"  every 10 using 3:8 lt 5 lc 0 pt 27 w lp
+		    plot "$file" every 10 using 3:8 lt 5 lc 0 pt 27 w lp
 		EOF
 		echo "DONE"
 	;;

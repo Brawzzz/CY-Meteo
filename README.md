@@ -1,10 +1,10 @@
-# --------------- CY-Météo --------------- #
+# CY-Météo
 
 The purpose of this school project is to treat a very big
 meteorological datas file and make some graphs to represent 
 theses datas.
 
-# ------ How to use the application ------ #
+## Usage 
 
 In order to know how you can use this application you can
 type the command ./meteo-v1_0.sh --help
@@ -17,42 +17,46 @@ Theses two commands make the same result, a graph with
 pression informations and another graph with wind 
 informations in the Antilles.
 
-# ------ Differents types of graphs -------- #
+## Examples
 
-Temperatures (-t) / pressures (-p) in mode 1 :
+Generated graph for -p2 options : 
+<div align="center">
+  <img src="GRAPHS/p2_graph.png" alt="FLY-Z" width="75%"/>
+</div>
+
+## Graphs
+
+- Temperatures (`-t`) / pressures (`-p`) in mode 1 :
     Error bar chart with the station ID on the x-axis
     and the minimum, maximum and mean on the y-axis.
 
-Temperatures (-t) / pressures (-p) in mode 2 :
+- Temperatures (`-t`) / pressures (`-p`) in mode 2 :
     Simple line diagram with the day and time of the 
     measurements on the x-axis and the average of the 
     measurements on the y-axis
 
-Temperatures (-t) / pressures (-p) in mode 3 :
+- Temperatures (`-t`) / pressures (`-p`) in mode 3 :
     Multi-line diagram with days on the x-axis and 
     measured values on the y-axis.
 
-Wind (-w) :
+- Wind (`-w`) :
     Vector diagram (oriented arrows) with the 
     abscissa corresponding to the longitude (West-East axis)
     and the ordinate corresponding to the latitude 
     (South-North axis).
 
-Altitude (-h) :
+- Altitude (`-h`) :
     Interpolated and coloured map diagram with the abscissa
     corresponding to longitude (West-East axis) and the ordinate
     corresponding to latitude (South-North axis).
 
-Moisture (-m) :
+- Moisture (`-m`) :
     Interpolated and coloured map diagram with the abscissa
     corresponding to longitude (West-East axis) and the ordinate
     corresponding to latitude (North-South axis).
 
-# -------------- NOT FINISH --------------- #
-- The options -t3/-p3 with sorting option tab dosent't work
-
-- Maybe we can adapt the xrange and the yrange for the graph  
-# ----------------------------------------- #
+## To Do 
+- -t3 / -p3 option with sorting option `tab`
 
 
 
