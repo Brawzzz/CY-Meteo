@@ -1,27 +1,28 @@
 # CY-Météo
 
-The purpose of this school project is to treat a very big
-meteorological datas file and make some graphs to represent 
+The purpose of this school project is to treat a very big meteorological datas file and make some graphs to represent 
 theses datas.
 
 ## Usage 
 
-In order to know how you can use this application you can
-type the command ./meteo-v1_0.sh --help
-Here two exemples : 
+Usage command : ***./meteo-v1_0.sh --help***
 
-./meteo-v1_0.sh -p2 -w -A -f data.csv
-./meteo-v1_0.sh -A -f data.csv -p2 --avl -w  
+Examples : 
 
-Theses two commands make the same result, a graph with 
-pression informations and another graph with wind 
-informations in the Antilles.
+ - ./meteo-v1_0.sh -p2 -w -A -f data.csv 
+- ./meteo-v1_0.sh -A -f data.csv -p2 --avl -w  
+
+Theses two commands generates the same result :
+One graph reprenseting pression during time and  one graph representing wind informations in the Antilles (-A).
 
 ## Examples
 
-Generated graph for -p2 options : 
+Generated graph for option s : -p2 (pressure) -h (Altitude), -m (Moisture) 
+
 <div align="center">
-  <img src="GRAPHS/p2_graph.png" alt="FLY-Z" width="75%"/>
+  <img src="GRAPHS/p2_graph.png" alt="FLY-Z" width="25%"/>
+  <img src="GRAPHS/h_graph.png" alt="FLY-Z" width="25%"/>
+  <img src="GRAPHS/m_graph.png" alt="FLY-Z" width="25%"/>
 </div>
 
 ## Graphs
