@@ -20,9 +20,9 @@ One graph reprenseting pression during time and  one graph representing wind inf
 Generated graph for option s : -p2 (pressure) -h (Altitude), -m (Moisture) 
 
 <div align="center">
-  <img src="GRAPHS/p2_graph.png" alt="FLY-Z" width="25%"/>
-  <img src="GRAPHS/h_graph.png" alt="FLY-Z" width="25%"/>
-  <img src="GRAPHS/m_graph.png" alt="FLY-Z" width="25%"/>
+  <img src="GRAPHS/p2_graph.png" alt="FLY-Z" width="30%"/>
+  <img src="GRAPHS/h_graph.png" alt="FLY-Z" width="30%"/>
+  <img src="GRAPHS/m_graph.png" alt="FLY-Z" width="30%"/>
 </div>
 
 ## Graphs
