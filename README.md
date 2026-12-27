@@ -9,20 +9,27 @@ Usage command : ***./meteo-v1_0.sh --help***
 
 Examples : 
 
- - ./meteo-v1_0.sh -p2 -w -A -f data.csv 
-- ./meteo-v1_0.sh -A -f data.csv -p2 --avl -w  
+ - ./meteo-v1_0.sh -f data.csv -F -p2 -w 
+- ./meteo-v1_0.sh -f data.csv -F -p2 -w --avl 
 
 Theses two commands generates the same result :
-One graph reprenseting pression during time and  one graph representing wind informations in the Antilles (-A).
+    - One graph reprenseting pression during time and 
+    - One graph representing wind directions
+
+Both in rhe specific timezone of France (-F)
 
 ## Examples
 
-Generated graph for option s : -p2 (pressure) -h (Altitude), -m (Moisture) 
+Generated graph for options : -p2 (pressure) -h (Altitude), -t3 (temperature), -m (Moisture) 
 
 <div align="center">
-  <img src="GRAPHS/p2_graph.png" alt="FLY-Z" width="30%"/>
-  <img src="GRAPHS/h_graph.png" alt="FLY-Z" width="30%"/>
-  <img src="GRAPHS/m_graph.png" alt="FLY-Z" width="30%"/>
+  <img src="GRAPHS/p2_graph.png" alt="FLY-Z" width="48%"/>
+  <img src="GRAPHS/h_graph.png" alt="FLY-Z" width="48%"/>
+</div>
+
+<div align="center">
+  <img src="GRAPHS/t3_graph.png" alt="FLY-Z" width="48%"/>
+  <img src="GRAPHS/m_graph.png" alt="FLY-Z" width="48%"/>
 </div>
 
 ## Graphs
